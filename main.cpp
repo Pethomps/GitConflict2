@@ -6,7 +6,9 @@ int add(int a, int b);
 
 int main()
 {
+    cout << "Gretting...\n";
     cout << "Hello world!\n";
+
     return 0;
 }
 
